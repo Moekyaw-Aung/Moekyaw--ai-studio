@@ -1,0 +1,5 @@
+{
+  "name": "Translate Lite",
+  "description": "A lightweight translation app with text and voice support using Gemini AI.",
+  "requestFramePermissions": ["microphone"]
+}
